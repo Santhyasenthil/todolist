@@ -1,0 +1,51 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.input-container {
+  margin-bottom: 30px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background-color: #7b2cbf;
+  color: white;
+  cursor: pointer;
+}
+
+.content-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  color: black;
+  width: 400px;
+  min-height: 300px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.title.purple {
+  background-color: #7b2cbf;
+  color: white;
+  padding: 5px 10px;
+  display: inline-block;
+}
+
+.todo-item {
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  padding: 5px;
+}
